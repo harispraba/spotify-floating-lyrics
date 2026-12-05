@@ -50,7 +50,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           tagName: ${{ github.ref_name }}
-          releaseName: Spotify Floating Lyrics ${{ github.ref_name }}
+          releaseName: Floating Lyrics for Spotify ${{ github.ref_name }}
           releaseDraft: true
           generateReleaseNotes: true
           releaseBody: |

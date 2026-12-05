@@ -1,4 +1,4 @@
-# Spotify Floating Lyrics
+# Floating Lyrics for Spotify
 
 A small always-on-top, see-through window that shows time-synced lyrics for whatever the Spotify desktop app is playing. The current line fills in as it's sung. Built with [Tauri 2](https://tauri.app) (Rust + TypeScript), so one codebase runs on Windows, macOS and Linux.
 
@@ -10,7 +10,9 @@ A small always-on-top, see-through window that shows time-synced lyrics for what
 - **Lyrics from [LRCLIB](https://lrclib.net)**, a free, open database of synced lyrics.
 - **Click-through lock** so the lyrics never block what's underneath.
 
-> **Status:** v0.2.0. Tested on Windows 11 with the Microsoft Store version of Spotify. The Linux version builds and passes its tests in CI but hasn't been run yet, and the macOS version hasn't been built.
+This is an independent app. It isn't made by, endorsed by or affiliated with Spotify.
+
+> **Status:** v0.3.0. Tested on Windows 11 with the Microsoft Store version of Spotify. The Linux version builds and passes its tests in CI but hasn't been run yet, and the macOS version hasn't been built.
 
 ## Download
 

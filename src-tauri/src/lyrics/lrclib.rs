@@ -11,10 +11,10 @@ use crate::player::Track;
 const API_BASE: &str = "https://lrclib.net/api";
 /// LRCLIB asks clients to identify themselves, ideally with a link.
 const USER_AGENT: &str = concat!(
-    "spotify-floating-lyrics/",
+    "floating-lyrics-for-spotify/",
     env!("CARGO_PKG_VERSION"),
     " (",
-    env!("CARGO_PKG_REPOSITORY"),
+    env!("CARGO_PKG_HOMEPAGE"),
     ")"
 );
 const RETRY_DELAY: Duration = Duration::from_millis(800);
