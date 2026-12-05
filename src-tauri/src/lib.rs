@@ -146,7 +146,7 @@ fn setup_tray(app: &AppHandle) -> tauri::Result<()> {
     )?;
 
     let mut tray = TrayIconBuilder::with_id("main")
-        .tooltip("Spotify Floating Lyrics")
+        .tooltip("Floating Lyrics for Spotify")
         .menu(&menu)
         .on_menu_event(|app, event| match event.id().as_ref() {
             "visible" => toggle_visible(app),

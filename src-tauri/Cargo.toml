@@ -1,8 +1,9 @@
 [package]
 name = "spotify-floating-lyrics"
-version = "0.2.0"
+version = "0.3.0"
 description = "Floating, time-synced lyrics for whatever Spotify is playing"
-authors = ["harispraba"]
+authors = ["Agrika Labs"]
+homepage = "https://agrika.id"
 license = "MIT"
 repository = "https://github.com/harispraba/spotify-floating-lyrics"
 edition = "2024"

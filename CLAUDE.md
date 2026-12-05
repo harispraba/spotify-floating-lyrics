@@ -1,4 +1,4 @@
-# Spotify Floating Lyrics
+# Floating Lyrics for Spotify
 
 A Tauri 2 desktop app: a transparent, always-on-top window that shows time-synced lyrics for whatever the Spotify desktop app is playing. The backend is Rust (`src-tauri/`) and the frontend is vanilla TypeScript with Vite (`src/`). Windows comes first; Linux and macOS share the same codebase.
 

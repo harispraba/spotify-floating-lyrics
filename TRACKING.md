@@ -22,7 +22,6 @@ Every piece of work gets an ID. Search for one (`BUG-01`) to find its row, and s
 | BUG-03 | The last line always takes 7 s to fill | todo | P3 | Found writing TASK-17's tests. `syncedView` ignores the song's end, so a short outro cuts the fill off. Pinned in `sync.test.ts` |
 | BUG-01 | Position jumps to the end when SMTC has no timeline | todo | P2 | Found by reading the code. Store Spotify fills in the timeline, so not seen yet. See Details |
 | TASK-10 | Opt-in debug logging | todo | P2 | Only errors are logged now. Log the detected track, the raw SMTC timeline and which LRCLIB step matched |
-| TASK-20 | Fill in the installer metadata | todo | P3 | Windows lists the publisher as "harispraba", taken from the identifier. Set `publisher`, `copyright` and `licenseFile` under `bundle` in `tauri.conf.json` |
 | FEAT-10 | Show unsynced lyrics | todo | P2 | Today it says "Only unsynced lyrics exist for this song". Could show the plain text, scrolled by song progress |
 | FEAT-13 | Remember the timing offset per song | todo | P3 | Timing varies per LRCLIB entry, so one global offset doesn't fit every song |
 | FEAT-14 | Colour and theme settings | todo | P3 | Colours are already custom properties at the top of `styles.css` |
@@ -36,6 +35,8 @@ Every piece of work gets an ID. Search for one (`BUG-01`) to find its row, and s
 
 | ID | Title | Done | Notes |
 | --- | --- | --- | --- |
+| TASK-22 | Rename to Floating Lyrics for Spotify, with a new app identifier | 2026-12-05 | v0.3.0. The name no longer starts with Spotify's, and the README says the app is independent. The identifier is `id.agrika.floatinglyrics`, so Windows treats it as a new app: uninstall 0.2.0 by hand, and the saved settings start fresh. Checked by CI and the release build; not yet installed on a real Windows |
+| TASK-20 | Fill in the installer metadata | 2026-12-05 | `publisher` is Agrika Labs and `homepage` is agrika.id, under `bundle` in `tauri.conf.json`; the LRCLIB user agent names the same homepage. No `licenseFile` in the installer: the licence stays in the repo |
 | FEAT-01 | Transparent always-on-top overlay | 2026-10-20 | Previous, current and next lines. The current line fills amber as it's sung |
 | FEAT-02 | Windows playback via SMTC | 2026-10-20 | Compiles for Windows. Not tried against real Spotify yet (TASK-05) |
 | FEAT-03 | Linux playback via MPRIS | 2026-10-20 | Tested against a fake Spotify on D-Bus |
